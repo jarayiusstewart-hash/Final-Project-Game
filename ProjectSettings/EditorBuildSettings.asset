@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/MainMenu.unity
+    guid: 6ae269d4a048d0e40802af3f27b9cc5c
+  - enabled: 1
     path: Assets/HollowLight_Prototype.unity
     guid: 99938e46ccd6730418b29928196a5313
   m_configObjects:
