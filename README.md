@@ -312,3 +312,15 @@ See [FEEDBACK.md](FEEDBACK.md) for the Testing Session 1 findings and completed 
 **Play the Beta Build**
 
 https://jarayiusstewart-hash.itch.io/hollowlight
+
+## Project Postmortem
+
+The postmortem reflects on the development of Hollowlight as a solo developer. It covers the game's inspiration, successes, challenges, scope and time management, playtesting feedback, personal growth, lessons learned, and future development plans.
+
+**View Postmortem:** [Hollowlight — A Solo Developer's Postmortem](https://docs.google.com/document/d/1YXyvaF9X8tl04GZHyFIbRJCLUmC5RcnZ/edit?usp=sharing&ouid=118217475948280326326&rtpof=true&sd=true)
+
+## Final Presentation
+
+The final presentation covers the concept and inspiration behind Hollowlight, its core gameplay mechanics, development challenges, solutions, and future development plans.
+
+**View Presentation:** [Hollowlight — Final Presentation](https://docs.google.com/presentation/d/1Io6slHLYTGfX8Fzol39k7dlsEIcOO_eU/edit?usp=sharing&ouid=118217475948280326326&rtpof=true&sd=true)
