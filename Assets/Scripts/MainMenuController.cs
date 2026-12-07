@@ -4,6 +4,10 @@ using UnityEngine.SceneManagement;
 
 public class MainMenuController : MonoBehaviour
 {
+    public void PlayStory()
+    {
+        SceneManager.LoadScene("Hollowlight_Story");
+    }
     public void PlayDemo()
     {
         SceneManager.LoadScene("HollowLight_Prototype");
